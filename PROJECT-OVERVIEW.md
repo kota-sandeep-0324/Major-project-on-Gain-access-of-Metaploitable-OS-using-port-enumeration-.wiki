@@ -1,0 +1,9 @@
+•	The goal of this project is to gain access to a Metaploitable operating system using port enumeration. Metaploitable is a vulnerable virtual machine that is designed for use in security training and testing. It is a Linux-based operating system that contains a variety of vulnerable software and services, including web servers, databases, and network services. 
+ 
+•	To gain access to the Metaploitable operating system, we will use port enumeration to identify the open ports and services on the system. This information can be useful for security testing, as it can help identify potential vulnerabilities and security risks that can be exploited to gain access to the system. 
+ 
+•	To perform port enumeration on the Metaploitable operating system, we will use a variety of tools and techniques, including network scanners, port scanners, and other specialized tools. These tools will be used to identify the open ports and services on the system, and will also provide additional information such as the version of the service and the software that is running on it. 
+ 
+•	Once the open ports and services have been identified, we will use this information to plan and execute further security testing and attacks, in order to gain access to the Metaploitable operating system. This will include techniques such as scanning for known vulnerabilities, testing for weak or default passwords, and exploiting software vulnerabilities to gain access to the system. 
+ 
+•	Overall, this project will provide a comprehensive overview of the process of gaining access to a Metaploitable operating system using port enumeration. By using a variety of tools and techniques, we will identify the open ports and services on the system, and will use this information to plan and execute effective security testing and attacks.  
